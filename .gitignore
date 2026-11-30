@@ -1,0 +1,8 @@
+# Environment & Configuration files (configured directly on the deployment server)
+ocelot*.json
+appsettings*.json
+appsetting*.json
+
+# Runtime Logs
+Logs/
+logs/
